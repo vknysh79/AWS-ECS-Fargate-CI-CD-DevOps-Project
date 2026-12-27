@@ -1,11 +1,5 @@
 # AWS ECS Fargate CI/CD & Multi-Environment Infrastructure
 
-[![AWS Fargate](https://img.shields.io/badge/AWS-ECS%20Fargate-orange?logo=amazon-aws)](https://aws.amazon.com/fargate/)
-[![Terraform](https://img.shields.io/badge/Infrastructure%20as%20Code-Terraform-7B42BC?logo=terraform)](https://www.terraform.io/)
-[![Jenkins](https://img.shields.io/badge/CI%2FCD-Jenkins-D33833?logo=jenkins)](https://www.jenkins.io/)
-[![Docker](https://img.shields.io/badge/Container-Docker-2496ED?logo=docker)](https://www.docker.com/)
-[![Python](https://img.shields.io/badge/Backend-Python%20%2F%20Flask-3776AB?logo=python)](https://flask.palletsprojects.com/)
-
 Production-ready DevOps repository featuring a multi-environment AWS ECS Fargate deployment architecture using Terraform modules, Application Load Balancers with Dual Target Groups (Blue/Green support), Amazon ECR, S3 remote state storage with DynamoDB state locking, and separate Jenkins CI/CD pipeline jobs for application and infrastructure management.
 
 ---
